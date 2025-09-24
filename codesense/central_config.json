@@ -1,0 +1,16 @@
+{
+  "license_id": "68d2bdd616058b6ee5403fd9",
+  "client": {
+    "name": "Izran Corp",
+    "contact_email": "izran@admin.com"
+  },
+  "limits": {
+    "scans": 150,
+    "users": 20
+  },
+  "expiry": "2025-12-31T23:59:59",
+  "status": "active",
+  "issued_at": "2025-09-23T15:42:07.929149+00:00",
+  "central_pubkey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAVTkAs5huah8WUMyF7CwqPwD9rrstfTqcXw5h+yelWbI=\n-----END PUBLIC KEY-----\n",
+  "signature": "5Wy3qQx/hPcq+cqUHKwIMRWWQ0bmDw+NnN98Y/l9DPm0qMDMJe0ihXkhDO3vDhxCTWFSzxhCZHF18jgzuvKzDg=="
+}
